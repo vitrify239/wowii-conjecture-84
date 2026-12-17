@@ -52,3 +52,8 @@ The overall route matches Gebendorfer's as described in his issue, but the endin
 4. P. Erdős, M. Saks, V. T. Sós, *Maximum induced trees in graphs*, J. Combin. Theory Ser. B 41 (1986) 61–79 (Theorem 2.2, proof credited to F. Chung). Lean formalization: [KitaKen1/wowii-graph-conjecture-31-lean](https://github.com/KitaKen1/wowii-graph-conjecture-31-lean).
 5. O. Mehta, claimed proof, [ommehta0022/conjecture84-resolution](https://github.com/ommehta0022/conjecture84-resolution) and [formal-conjectures PR #7669](https://github.com/google-deepmind/formal-conjectures/pull/7669).
 6. B. D. McKay, A. Piperno, *Practical graph isomorphism, II*, J. Symbolic Comput. 60 (2014) 94–112 (nauty / `geng`).
+
+## License
+
+* **Code:** everything in [`verification/`](verification/) and [`exploration/`](exploration/) is under the [MIT License](LICENSE).
+* **Text and data:** the write-ups ([README.md](README.md), [PROOF.md](PROOF.md), [LOG.md](LOG.md)) and the outputs in [`verification/results/`](verification/results/) and [`exploration/`](exploration/) are under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt) (CC BY 4.0).
