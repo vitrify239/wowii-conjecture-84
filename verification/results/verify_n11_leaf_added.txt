@@ -1,0 +1,4 @@
+mode 1: checked 29317240 (nontrivial 271377) counterexamples 0
+mode 1: checked 27081430 (nontrivial 233712) counterexamples 0
+mode 1: checked 30172240 (nontrivial 209656) counterexamples 0
+mode 1: checked 30594800 (nontrivial 212503) counterexamples 0

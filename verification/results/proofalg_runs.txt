@@ -1,0 +1,12 @@
+n=9 (all connected graphs with a leaf):
+{'geodesic': 63297, 'graphs': 63308, 'deletion': 770, 'replacement': 42, 'chung+pendant': 11}
+random, seed 1, 8-16 vertices:
+{'geodesic': 2997, 'graphs': 3000, 'deletion': 592, 'replacement': 74, 'chung+pendant': 3}
+random, seed 2, 12-22 vertices:
+{'geodesic': 2998, 'graphs': 3000, 'deletion': 891, 'replacement': 208, 'chung+pendant': 2}
+struct_test.py (core + pendant paths; seeds 1,2,3; 300 attempts each, core sizes 5-10):
+{'deletion': 466, 'geodesic': 274, 'graphs': 299, 'chung+pendant': 25, 'replacement': 5}
+{'geodesic': 269, 'graphs': 300, 'deletion': 459, 'chung+pendant': 31, 'replacement': 2}
+{'geodesic': 264, 'graphs': 300, 'deletion': 501, 'chung+pendant': 36, 'replacement': 6}
+pass_test.py (the graphs that survive Steps 0-4):
+C] k=1,2,3; EEh_ k=1,2; E]~o k=1,2; G?qa`_ k=1; G?zTb_ k=1; G]~v~w k=1 -> all 'chung+pendant': 1

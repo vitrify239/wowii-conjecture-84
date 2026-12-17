@@ -1,0 +1,2 @@
+n=10 radius-critical with cut vertex: 1 ; 2-connected near-critical: 0
+RC-with-cut I?ABA_gc? r=5

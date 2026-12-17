@@ -1,0 +1,8 @@
+verification/c84
+verification/verify
+verification/vneg
+verification/stuck
+verification/stuck2
+verification/out/
+__pycache__/
+*.pyc
