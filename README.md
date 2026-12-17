@@ -1,8 +1,12 @@
 # WOWII Conjecture 84: an independent re-proof
 
-**Conjecture 84** (Graffiti.pc, *Written on the Wall II*). For every connected graph $G$ with minimum degree $\delta(G)\ge1$,
-$$\operatorname{tree}(G)\;\ge\;\frac{2\operatorname{rad}(G)}{\delta(G)},$$
-where $\operatorname{tree}(G)$ is the order of a largest induced tree.
+**Conjecture 84** (Graffiti.pc, *Written on the Wall II*). For every connected graph $`G`$ with minimum degree $`\delta(G)\ge1`$,
+
+```math
+\mathrm{tree}(G)\;\ge\;\frac{2\mathrm{rad}(G)}{\delta(G)},
+```
+
+where $`\mathrm{tree}(G)`$ is the order of a largest induced tree.
 
 **Status.** This conjecture was recently proved by **Jonas J. Gebendorfer**. His manuscript, dated 28 October 2026, was posted as [google-deepmind/formal-conjectures#7663](https://github.com/google-deepmind/formal-conjectures/issues/7663). A Lean 4 formalization of his proof was announced there on 3 November 2026 ([ProblemHunter/wowii84-lean](https://github.com/ProblemHunter/wowii84-lean)).
 
@@ -10,18 +14,18 @@ This repository gives a **second, independently found proof**. It was produced b
 
 ## The result
 
-* For $\delta\ge2$, a longest shortest path already gives $\operatorname{tree}\ge\operatorname{diam}+1>2\operatorname{rad}/\delta$.
+* For $`\delta\ge2`$, a longest shortest path already gives $`\mathrm{tree}\ge\mathrm{diam}+1>2\mathrm{rad}/\delta`$.
 * The real content is the leaf case:
 
-> **Theorem A.** If $G$ is connected and has a vertex of degree 1, then $\operatorname{tree}(G)\ge2\operatorname{rad}(G)$.
+> **Theorem A.** If $`G`$ is connected and has a vertex of degree 1, then $`\mathrm{tree}(G)\ge2\mathrm{rad}(G)`$.
 
-Theorem A is tight, for example for $C_{2k}$ with one pendant vertex. Together with the pendant-path replacement lemma it also gives Gebendorfer's form: *if $G$ has a cut vertex, then $\operatorname{tree}(G)\ge2\operatorname{rad}(G)$.*
+Theorem A is tight, for example for $`C_{2k}`$ with one pendant vertex. Together with the pendant-path replacement lemma it also gives Gebendorfer's form: *if $`G`$ has a cut vertex, then $`\mathrm{tree}(G)\ge2\mathrm{rad}(G)`$.*
 
 **Proof outline** (full proof in [PROOF.md](PROOF.md)). Take a smallest counterexample. Then:
-1. Replacing the shallower branches at a cut vertex by a single path keeps the radius and never makes $\operatorname{tree}$ bigger. So $G$ is a 2-connected core with pendant paths.
+1. Replacing the shallower branches at a cut vertex by a single path keeps the radius and never makes $`\mathrm{tree}`$ bigger. So $`G`$ is a 2-connected core with pendant paths.
 2. Deleting a non-cut vertex must lower the radius. So each such vertex is the unique farthest vertex from some centre.
 3. This forces **every core vertex to carry a pendant path**.
-4. Take the tip of any pendant path. Chung's two-geodesic argument (Erdős–Saks–Sós 1986, Thm 2.2) gives an induced path on $2r-1$ vertices. That path passes through a core vertex whose own pendant path can be attached, giving $2r$ vertices.
+4. Take the tip of any pendant path. Chung's two-geodesic argument (Erdős–Saks–Sós 1986, Thm 2.2) gives an induced path on $`2r-1`$ vertices. That path passes through a core vertex whose own pendant path can be attached, giving $`2r`$ vertices.
 
 The overall route matches Gebendorfer's as described in his issue, but the ending is different. We do not need equal pendant lengths; one pendant path at the right core vertex is enough.
 
@@ -36,7 +40,7 @@ The overall route matches Gebendorfer's as described in his issue, but the endin
 
 **Computer checks** (no counterexample found):
 * Conjecture 84 on all connected graphs up to 9 vertices.
-* The leaf / $\operatorname{diam}>\operatorname{rad}$ form on all connected graphs with 10 and 11 vertices (about $6.5\times10^8$ graphs at 11 vertices).
+* The leaf / $`\mathrm{diam}>\mathrm{rad}`$ form on all connected graphs with 10 and 11 vertices (about $`6.5\times10^8`$ graphs at 11 vertices).
 * The proof-as-algorithm on all leaf graphs up to 9 vertices, plus several thousand random and structured larger graphs.
 
 ## Caveats
